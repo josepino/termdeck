@@ -20,6 +20,7 @@ A terminal-native presentation engine for the terminal.
 - Code slides from fenced code blocks.
 - Table slides from standard Markdown tables.
 - Quote slides from standard blockquotes.
+- Split slides with side-by-side content.
 
 ---
 
@@ -50,9 +51,23 @@ Keep the layout readable, bold, and stable across different terminal widths.
 
 ---
 
+## Split view demo
+
+- Left side has bullet points
+- Great for comparisons
+- Or side-by-side explanations
+
+---SPLIT---
+
+- Right side has more details
+- Works with any markdown
+- Including nested content
+
+---
+
 ## Next version
 
 - Presenter notes.
 - Timer mode.
-- Stronger code/demo slides.
+- Stronger code and demo slides.
 - More themes and layout polish.
